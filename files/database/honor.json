@@ -150,6 +150,11 @@
         "d": "BLK-L09"
     },
     {
+        "m": "HONOR CHOICE T20",
+        "k": "GAS-L09",
+        "d": "GAS-L09"
+    },
+    {
         "m": "HONOR Magic V2",
         "k": "VER-N49",
         "d": "HNVER"
@@ -283,6 +288,26 @@
         "m": "HONOR Magic9 Pro Max",
         "k": "WKL-N59",
         "d": "HNWKLX"
+    },
+    {
+        "m": "HONOR Play20A",
+        "k": "MLD-LX3",
+        "d": "HNMLD-M"
+    },
+    {
+        "m": "HONOR Play20C",
+        "k": "MEL-LX2",
+        "d": "HNMEL-S"
+    },
+    {
+        "m": "HONOR Play20C",
+        "k": "MEL-LX3",
+        "d": "HNMEL-S"
+    },
+    {
+        "m": "HONOR Play20C",
+        "k": "MEL-LX2X",
+        "d": "HNMEL-S1"
     },
     {
         "m": "HONOR Play9A",
@@ -580,6 +605,11 @@
         "d": "HNMRK-QL"
     },
     {
+        "m": "HONOR X7f s",
+        "k": "MEY-LX2",
+        "d": "HNMEY-S"
+    },
+    {
         "m": "HONOR X8",
         "k": "TFY-LX1",
         "d": "HNTFY-Q"
@@ -698,11 +728,6 @@
         "m": "Honor X9b 5G",
         "k": "ALI-NX3P",
         "d": "HNALI-Q"
-    },
-    {
-        "m": "Melody",
-        "k": "MLD-LX3",
-        "d": "HNMLD-M"
     },
     {
         "m": "PORSCHE DESIGN HONOR Magic V2 RSR",
