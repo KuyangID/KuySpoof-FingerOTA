@@ -1610,6 +1610,11 @@
         "d": "umts_jorian"
     },
     {
+        "m": "XTM10",
+        "k": "XTM10",
+        "d": "XTM10"
+    },
+    {
         "m": "XTOUCH X",
         "k": "XTouch X",
         "d": "XTouch_X"
