@@ -385,6 +385,11 @@
         "d": "PIC8GS12"
     },
     {
+        "m": "PIC8GS16",
+        "k": "PIC8GS16",
+        "d": "PIC8GS16"
+    },
+    {
         "m": "PIC8GS8",
         "k": "PIC8GS8",
         "d": "PIC8GS8"
