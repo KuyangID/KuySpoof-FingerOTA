@@ -145,6 +145,16 @@
         "d": "somalia"
     },
     {
+        "m": "POCO C95 Pro",
+        "k": "2606FPC72L",
+        "d": "leedsa"
+    },
+    {
+        "m": "POCO C95 Pro",
+        "k": "2606FPC72Y",
+        "d": "leedsa"
+    },
+    {
         "m": "POCO F1",
         "k": "POCOPHONE F1",
         "d": "beryllium"
@@ -528,6 +538,16 @@
         "m": "REDMI 15C 5G",
         "k": "2508CRN2BI",
         "d": "tornado"
+    },
+    {
+        "m": "REDMI 17",
+        "k": "2606FRN72L",
+        "d": "leedsa"
+    },
+    {
+        "m": "REDMI 17",
+        "k": "2606FRN72Y",
+        "d": "leedsa"
     },
     {
         "m": "REDMI 17 5G",
