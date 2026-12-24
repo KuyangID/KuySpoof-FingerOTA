@@ -810,6 +810,16 @@
         "d": "brussels"
     },
     {
+        "m": "REDMI Note 18",
+        "k": "M077CE",
+        "d": "mist"
+    },
+    {
+        "m": "REDMI Note 18 Pro",
+        "k": "M540BF",
+        "d": "zadar"
+    },
+    {
         "m": "REDMI Turbo 4",
         "k": "24129RT7CC",
         "d": "rodin"
