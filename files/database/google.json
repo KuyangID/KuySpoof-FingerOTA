@@ -205,6 +205,11 @@
         "d": "marlin"
     },
     {
+        "m": "SEGO_Pixel",
+        "k": "SEGO Pixel",
+        "d": "SEGO_Pixel"
+    },
+    {
         "m": "gambit",
         "k": "gambit",
         "d": "gambit"
