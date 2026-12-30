@@ -2686,8 +2686,23 @@
     },
     {
         "m": "Xiaomi 18 Pro",
+        "k": "2609BPN61G",
+        "d": "hongkong"
+    },
+    {
+        "m": "Xiaomi 18 Pro",
         "k": "M610BB",
         "d": "hongkong"
+    },
+    {
+        "m": "Xiaomi 18 Pro Max",
+        "k": "2611FPNFAG",
+        "d": "madrid"
+    },
+    {
+        "m": "Xiaomi 18 Pro Max",
+        "k": "2611FPNFAR",
+        "d": "madrid"
     },
     {
         "m": "Xiaomi 18 Pro Max",
